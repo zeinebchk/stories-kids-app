@@ -5,7 +5,7 @@ import "./lunch-story.css"
 import { motion } from 'framer-motion';
 import { useParams } from 'react-router-dom';
 import './audio-player.css'
-import Loading from '../assets/loading.gif'
+import Loading from '../../assets/Loading.gif'
 function LunchStory() {
         // const {id}=useParams();
         const [transcription,setTranscription]=useState([])
